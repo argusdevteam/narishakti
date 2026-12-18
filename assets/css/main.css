@@ -388,12 +388,16 @@ h6 {
   }
 
   .navmenu .season-nav>a,
-  .navmenu .season-nav>a:focus {
+  .navmenu .season-nav>a:focus,
+  .navmenu li.season-nav:last-child>a {
     background: linear-gradient(135deg, #792752 0%, #923f6e 100%);
     color: #ffffff;
     border-radius: 8px;
-    padding: 13px 24px;
+    padding: 12px 20px;
     margin-left: 14px;
+    justify-content: center;
+    gap: 8px;
+    line-height: 1;
     font-weight: 700;
     border: 1px solid rgba(255, 255, 255, 0.18);
     box-shadow: 0 12px 28px rgba(121, 39, 82, 0.24);
@@ -410,8 +414,11 @@ h6 {
 
   .navmenu .season-nav>a i,
   .navmenu .season-nav>a:focus i {
-    font-size: 14px;
-    margin-left: 8px;
+    font-size: 13px;
+    line-height: 1;
+    margin-left: 0;
+    display: inline-flex;
+    align-items: center;
   }
 
   .navmenu .season-nav ul {
@@ -2070,6 +2077,16 @@ section,
   transition: all 0.4s ease;
   height: 100%;
   position: relative;
+}
+
+.services .service-item ul {
+  text-align: left;
+  padding-left: 1.1rem;
+  margin-bottom: 0;
+}
+
+.services .service-item ul li {
+  padding-left: 0.25rem;
 }
 
 .services .service-item:hover {
